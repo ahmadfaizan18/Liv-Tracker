@@ -52,7 +52,7 @@ Location permission enabled.
 ## Notes
 You will need to allow location in your browser. It will also require a secure context, which localhost usually is.
 
-This application uses OpenStreetMap and Leaflet.js and Socket.IO client from external sources.
+This application loads OpenStreetMap tiles and Leaflet.js from external sources.
 
 The current server will push live updates to all clients.
 
